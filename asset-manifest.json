@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/static/js/main.5e86ed2c.js",
-    "index.html": "/index.html",
-    "main.5e86ed2c.js.map": "/static/js/main.5e86ed2c.js.map"
+    "main.js": "/icd-connect-pwa/static/js/main.6b94f04a.js",
+    "index.html": "/icd-connect-pwa/index.html",
+    "main.6b94f04a.js.map": "/icd-connect-pwa/static/js/main.6b94f04a.js.map"
   },
   "entrypoints": [
-    "static/js/main.5e86ed2c.js"
+    "static/js/main.6b94f04a.js"
   ]
 }
